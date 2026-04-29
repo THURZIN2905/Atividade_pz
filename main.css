@@ -1,0 +1,59 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+h1 {
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+.form input, .form select {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+}
+
+.verde {
+  background: green;
+}
+
+.amarela {
+  background: goldenrod;
+}
+
+.vermelha {
+  background: red;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card button {
+  background: black;
+  color: white;
+}

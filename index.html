@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>UPA - Fila de Atendimento</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <h1>UPA</h1>
+
+  <div class="form">
+    <input type="text" id="nome" placeholder="Nome">
+    <input type="number" id="idade" placeholder="Idade">
+    <input type="text" id="sintoma" placeholder="Sintoma">
+
+    <select id="prioridade">
+      <option value="verde">Verde</option>
+      <option value="amarela">Amarela</option>
+      <option value="vermelha">Vermelha</option>
+    </select>
+
+    <button onclick="adicionarPaciente()">Cadastrar</button>
+  </div>
+
+  <div class="acoes">
+    <button onclick="chamarPaciente()">Chamar Próximo</button>
+    <button onclick="limparFila()">Limpar Fila</button>
+  </div>
+
+  <h3>Total na fila: <span id="contador">0</span></h3>
+
+  <ul id="fila"></ul>
+
+  <script src="main.js"></script>
+</body>
+</html>
